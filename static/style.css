@@ -1,0 +1,26 @@
+body {
+    background-color: #f8f9fa;
+    padding-top: 20px;
+}
+
+.table-container {
+    max-height: 80vh;
+    overflow-y: auto;
+    border: 1px solid #dee2e6;
+    border-radius: .25rem;
+    background-color: #fff;
+}
+
+/* Make table headers sticky */
+.table thead th {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    background-color: #343a40; /* Match thead-dark */
+}
+
+pre {
+    white-space: pre-wrap;
+    word-wrap: break-word;
+    margin-bottom: 0;
+}

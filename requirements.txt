@@ -1,0 +1,6 @@
+flask
+pandas
+requests
+pynput
+rich
+dash
